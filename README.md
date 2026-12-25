@@ -1,4 +1,4 @@
-# PureAcoustic
+# PureRF
 
 The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**—comes from two things:
 
